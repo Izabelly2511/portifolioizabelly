@@ -1,0 +1,38 @@
+.home {
+    display: flex;
+    align-items: center;
+    margin-left: 200px;
+  }
+  
+  .apresentacao {
+    max-width: 50%;
+  }
+  
+  .titulo {
+    margin-top: 300px;
+    font-family: var(--fonte-principal);
+    font-size:50px;
+    color: var(--rosa); 
+    margin-bottom: 2rem;
+  }
+  
+  .paragrafo {
+    font-family: var(--fonte-secundaria);
+    font-weight: bold;
+    font-size: 30px;
+    margin-left: 20px;
+    color: var(--preto);
+  }
+ 
+  
+
+  .minhaFoto {
+    position: absolute;
+    top: 30%;
+    left: 60%;
+    width: 400px; 
+    height: 400px;
+    object-fit: cover;
+    
+  }
+  

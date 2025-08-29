@@ -1,0 +1,42 @@
+/* Menu.module.css */
+
+.navegacao {
+    display: flex;
+    justify-content: center;
+    gap: 15px; /* Espaço entre os links */
+    background-color: #87c5d8; /* Fundo azul claro */
+    padding: 10px 0;
+}
+
+.navegacao a {
+    text-decoration: none;
+    color: white;
+    padding: 8px 20px;
+    border-radius: 25px; /* Deixa estilo de "pill" */
+    font-weight: bold;
+    transition: transform 0.2s, opacity 0.2s;
+}
+
+/* Cores diferentes para cada link */
+.navegacao a:nth-child(1) {
+    background-color: #7e82b8; /* roxo */
+}
+.navegacao a:nth-child(2) {
+    background-color: #c978ac; /* rosa */
+}
+.navegacao a:nth-child(3) {
+    background-color: #f27c72; /* vermelho/laranja */
+}
+.navegacao a:nth-child(4) {
+    background-color: #ff7f50; /* laranja */
+}
+.navegacao a:nth-child(5) {
+    background-color: #f9b384; /* pêssego */
+}
+
+/* Efeito ao passar o mouse */
+.navegacao a:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+    cursor: pointer;
+}

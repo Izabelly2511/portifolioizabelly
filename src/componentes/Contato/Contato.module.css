@@ -1,0 +1,29 @@
+.contato {
+    text-align: center; 
+    padding: 40px;
+  }
+
+.titulo {
+    margin-top: 250px;
+    font-family: var(--fonte-principal);
+    font-size:40px;
+    font-weight: bold;
+    color: var(--verde-agua);
+    margin-bottom: 60px;
+  }
+
+  .conteudo  {
+    font-size: 20px;
+    margin-left: 300px;
+    font-family: var(--fonte-segundaria);
+    color: var(--verde-agua);
+    text-align: left;
+    
+  }
+
+  .conteudo a{ 
+    color: var(--verde-agua);
+    text-decoration: none;
+  }
+
+ 

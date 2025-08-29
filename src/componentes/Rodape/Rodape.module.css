@@ -1,0 +1,10 @@
+.rodape{
+    background-image: url(/src/assets/fundorodape.png);
+    background-size: cover;
+    color: var(--branco);
+    padding: 6rem 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    column-gap: 0.5rem;
+}

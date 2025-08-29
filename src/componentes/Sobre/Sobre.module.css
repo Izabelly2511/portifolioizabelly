@@ -1,0 +1,42 @@
+.sobre {
+    margin-top: 450px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+  }
+  
+  .imagens {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .minhaFoto {
+    width: 400px;
+    height: 400px;
+    border-radius: 50%;
+    object-fit: cover;
+    
+  }
+  
+  .apresentacao {
+    flex: 2;
+    padding: 0 40px;
+  }
+  
+  .titulo {
+    font-family: var(--fonte-principal);
+    font-size: 40px;
+    color: var(--verde-agua);
+    margin-bottom: 60px;
+    text-align:center;
+    margin-right: 80px;
+  }
+  
+  .paragrafo {
+    font-size: 20px;
+    color: var(--preto);
+  }
+  
