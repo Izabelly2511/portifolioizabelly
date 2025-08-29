@@ -19,6 +19,7 @@
 }
 
 .lista {
+   gap: 20px;
     margin-left: 200px;
     display: grid;
     grid-template-columns: repeat(4, 1fr); 
